@@ -15,10 +15,6 @@ C04,Bluebird Bakery,2001:db8:3::/48,48
 C04,Bluebird Bakery,2001:db8:33::/48,48
 C04,Bluebird Bakery,2001:db8:63::/48,48
 C04,Bluebird Bakery,2001:db8:93::/48,48
-C05,Brookside Bakery,192.0.2.0/28,28
-C05,Brookside Bakery,192.0.2.192/28,28
-C05,Brookside Bakery,198.51.100.128/28,28
-C05,Brookside Bakery,203.0.113.64/28,28
 C06,Copper Bakery,2001:db8:4::/48,48
 C06,Copper Bakery,2001:db8:34::/48,48
 C06,Copper Bakery,2001:db8:64::/48,48
@@ -38,7 +34,6 @@ C09,Granite Bakery,2001:db8:97::/48,48
 C10,Harbor Bakery,192.0.2.16/28,28
 C10,Harbor Bakery,192.0.2.208/28,28
 C10,Harbor Bakery,198.51.100.144/28,28
-C10,Harbor Bakery,203.0.113.80/28,28
 C11,Juniper Bakery,2001:db8:8::/48,48
 C11,Juniper Bakery,2001:db8:38::/48,48
 C11,Juniper Bakery,2001:db8:68::/48,48
@@ -59,6 +54,7 @@ C15,Beacon Clinic,192.0.2.32/28,28
 C15,Beacon Clinic,192.0.2.224/28,28
 C15,Beacon Clinic,198.51.100.160/28,28
 C15,Beacon Clinic,203.0.113.96/28,28
+C15,Beacon Clinic,2001:db8:c::/48,48
 C16,Bluebird Clinic,2001:db8:c::/48,48
 C16,Bluebird Clinic,2001:db8:3c::/48,48
 C16,Bluebird Clinic,2001:db8:6c::/48,48
@@ -75,7 +71,7 @@ C19,Crescent Clinic,2001:db8:f::/48,48
 C19,Crescent Clinic,2001:db8:3f::/48,48
 C19,Crescent Clinic,2001:db8:6f::/48,48
 C19,Crescent Clinic,2001:db8:9f::/48,48
-C20,Driftwood Clinic,192.0.2.48/28,28
+C20,Driftwood Clinic,192.0.2.48/28,32
 C20,Driftwood Clinic,192.0.2.240/28,28
 C20,Driftwood Clinic,198.51.100.176/28,28
 C20,Driftwood Clinic,203.0.113.112/28,28
