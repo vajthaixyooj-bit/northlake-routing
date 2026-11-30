@@ -1,5 +1,5 @@
 router,interface,customer_id,customer_name,urpf_mode,source_filter,allowed_source_prefixes
-nlf-edge-01,port-1,C01,Alder Bakery,strict,enabled,2001:db8::/48 2001:db8:30::/48 2001:db8:60::/48 2001:db8:90::/48
+nlf-edge-01,port-1,C01,Alder Bakery,strict,enabled,2001:db8::/48 2001:db8:30::/48 2001:db8:60::/48 2001:db8:90::/48 2001:db8:a0::/48
 nlf-edge-01,port-2,C02,Aspen Bakery,strict,enabled,2001:db8:1::/48 2001:db8:31::/48 2001:db8:61::/48 2001:db8:91::/48
 nlf-edge-01,port-3,C03,Beacon Bakery,strict,enabled,2001:db8:2::/48 2001:db8:32::/48 2001:db8:62::/48 2001:db8:92::/48
 nlf-edge-01,port-4,C04,Bluebird Bakery,strict,enabled,2001:db8:3::/48 2001:db8:33::/48 2001:db8:63::/48 2001:db8:93::/48
