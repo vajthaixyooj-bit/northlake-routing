@@ -38,24 +38,23 @@ nlf-edge-04,port-6,C36,Willow Hardware,strict,enabled,2001:db8:1c::/48 2001:db8:
 nlf-edge-04,port-7,C37,Alder Law Office,strict,enabled,2001:db8:1d::/48 2001:db8:4d::/48 2001:db8:7d::/48
 nlf-edge-04,port-8,C38,Aspen Law Office,strict,enabled,2001:db8:1e::/48 2001:db8:4e::/48 2001:db8:7e::/48
 nlf-edge-04,port-9,C39,Beacon Law Office,strict,enabled,2001:db8:1f::/48 2001:db8:4f::/48 2001:db8:7f::/48
-nlf-edge-04,port-10,C40,Bluebird Law Office,strict,enabled,192.0.2.112/28 198.51.100.48/28 198.51.100.240/28
+nlf-edge-04,port-10,C40,Bluebird Law Office,off,disabled,192.0.2.112/28 198.51.100.48/28 198.51.100.240/28
 nlf-edge-05,port-1,C41,Brookside Law Office,strict,enabled,2001:db8:20::/48 2001:db8:50::/48 2001:db8:80::/48
 nlf-edge-05,port-2,C42,Copper Law Office,strict,enabled,2001:db8:21::/48 2001:db8:51::/48 2001:db8:81::/48
 nlf-edge-05,port-3,C43,Crescent Law Office,strict,enabled,2001:db8:22::/48 2001:db8:52::/48 2001:db8:82::/48
 nlf-edge-05,port-4,C44,Driftwood Law Office,strict,enabled,2001:db8:23::/48 2001:db8:53::/48 2001:db8:83::/48
-nlf-edge-05,port-5,C45,Granite Law Office,strict,enabled,192.0.2.128/28 198.51.100.64/28 203.0.113.0/28
+nlf-edge-05,port-5,C45,Granite Law Office,loose,enabled,192.0.2.128/28 198.51.100.64/28 203.0.113.0/28
 nlf-edge-05,port-6,C46,Harbor Law Office,strict,enabled,2001:db8:24::/48 2001:db8:54::/48 2001:db8:84::/48
 nlf-edge-05,port-7,C47,Juniper Law Office,strict,enabled,2001:db8:25::/48 2001:db8:55::/48 2001:db8:85::/48
 nlf-edge-05,port-8,C48,Willow Law Office,strict,enabled,2001:db8:26::/48 2001:db8:56::/48 2001:db8:86::/48
 nlf-edge-05,port-9,C49,Alder Dental,strict,enabled,2001:db8:27::/48 2001:db8:57::/48 2001:db8:87::/48
-nlf-edge-05,port-10,C50,Aspen Dental,strict,enabled,192.0.2.144/28 198.51.100.80/28 203.0.113.16/28
+nlf-edge-05,port-10,C50,Aspen Dental,strict,enabled,192.0.2.144/28 198.51.100.80/28 203.0.113.16/28 2001:db8:28::/48
 nlf-edge-06,port-1,C51,Beacon Dental,strict,enabled,2001:db8:28::/48 2001:db8:58::/48 2001:db8:88::/48
 nlf-edge-06,port-2,C52,Bluebird Dental,strict,enabled,2001:db8:29::/48 2001:db8:59::/48 2001:db8:89::/48
 nlf-edge-06,port-3,C53,Brookside Dental,strict,enabled,2001:db8:2a::/48 2001:db8:5a::/48 2001:db8:8a::/48
 nlf-edge-06,port-4,C54,Copper Dental,strict,enabled,2001:db8:2b::/48 2001:db8:5b::/48 2001:db8:8b::/48
-nlf-edge-06,port-5,C55,Crescent Dental,strict,enabled,192.0.2.160/28 198.51.100.96/28 203.0.113.32/28
+nlf-edge-06,port-5,C55,Crescent Dental,strict,enabled,192.0.2.160/28 198.51.100.96/28
 nlf-edge-06,port-6,C56,Driftwood Dental,strict,enabled,2001:db8:2c::/48 2001:db8:5c::/48 2001:db8:8c::/48
 nlf-edge-06,port-7,C57,Granite Dental,strict,enabled,2001:db8:2d::/48 2001:db8:5d::/48 2001:db8:8d::/48
 nlf-edge-06,port-8,C58,Harbor Dental,strict,enabled,2001:db8:2e::/48 2001:db8:5e::/48 2001:db8:8e::/48
 nlf-edge-06,port-9,C59,Juniper Dental,strict,enabled,2001:db8:2f::/48 2001:db8:5f::/48 2001:db8:8f::/48
-nlf-edge-06,port-10,C60,Willow Dental,strict,enabled,192.0.2.176/28 198.51.100.112/28 203.0.113.48/28
