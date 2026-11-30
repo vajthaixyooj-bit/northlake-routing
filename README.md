@@ -245,8 +245,39 @@ and the packages in `requirements.txt`, and then runs:
    Security checks job turns red and lists the 5 customers with
    anti-spoofing problems. The other checks still run.
 
+### Known limitation: merging is not blocked
+
+GitHub Actions **detects** unsafe configuration changes automatically, but in
+this repository it does not **stop** them from being merged.
+
+Normally, a rule called **"Require status checks to pass before merging"**
+(set up with branch protection or a ruleset on `main`) would make the
+**Merge pull request** button unusable until all four checks are green. On
+GitHub's free plan, these rules are not enforced on **private**
+repositories, and this repository is private. So a pull request with failing
+checks shows a clear warning ("Some checks were not successful"), but GitHub
+still allows it to be merged.
+
+Until that rule can be turned on, the person reviewing a pull request must
+check that all four checks are green before merging. To turn the rule on,
+either move to a GitHub plan that enforces rules on private repositories, or
+make the repository public.
+
 ## Project status
 
-Done so far: fake data (clean and demo), the RPKI validator, the security
-checks, the tests, and the GitHub Actions workflow. Nothing has been
-uploaded to GitHub yet.
+The project is complete and uploaded to a private GitHub repository.
+
+- Done: fake data (clean and demo), the RPKI validator, the route filter and
+  anti-spoofing security checks, 62 automated tests, flake8 linting, and the
+  GitHub Actions workflow.
+- All four checks pass on `main`.
+- Both pull request demonstrations worked. GitHub Actions ran automatically
+  when each pull request was opened:
+
+| Pull request | Change | Result |
+|--------------|--------|--------|
+| #1 `demo-failing-checks` | Copies demo files with problems into `data/` | ❌ RPKI validator and security checks fail (40 invalid announcements; 10 security problems for 9 customers). ✅ pytest and flake8 pass, because the code did not change. |
+| #2 `demo-passing-checks` | Adds one correctly configured IPv6 block for customer C01 | ✅ All four checks pass |
+
+Both demonstration pull requests are left open on purpose and should
+**not** be merged.
