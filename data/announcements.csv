@@ -1,0 +1,201 @@
+announcement_id,scenario,customer_name,prefix,origin_asn,roa_id,roa_prefix,roa_origin_asn,roa_max_length,expected_rpki_result
+A001,valid,Alder Bakery,2001:db8::/48,64512,R001,2001:db8::/48,64512,48,Valid
+A002,valid,Aspen Bakery,2001:db8:1::/48,64513,R002,2001:db8:1::/48,64513,48,Valid
+A003,valid,Beacon Bakery,2001:db8:2::/48,64514,R003,2001:db8:2::/48,64514,48,Valid
+A004,valid,Bluebird Bakery,2001:db8:3::/48,64515,R004,2001:db8:3::/48,64515,48,Valid
+A005,valid,Brookside Bakery,192.0.2.0/28,64516,R005,192.0.2.0/28,64516,28,Valid
+A006,valid,Copper Bakery,2001:db8:4::/48,64517,R006,2001:db8:4::/48,64517,48,Valid
+A007,valid,Crescent Bakery,2001:db8:5::/48,64518,R007,2001:db8:5::/48,64518,48,Valid
+A008,valid,Driftwood Bakery,2001:db8:6::/48,64519,R008,2001:db8:6::/48,64519,48,Valid
+A009,valid,Granite Bakery,2001:db8:7::/48,64520,R009,2001:db8:7::/48,64520,48,Valid
+A010,valid,Harbor Bakery,192.0.2.16/28,64521,R010,192.0.2.16/28,64521,28,Valid
+A011,valid,Juniper Bakery,2001:db8:8::/48,64522,R011,2001:db8:8::/48,64522,48,Valid
+A012,valid,Willow Bakery,2001:db8:9::/48,64523,R012,2001:db8:9::/48,64523,48,Valid
+A013,valid,Alder Clinic,2001:db8:a::/48,64524,R013,2001:db8:a::/48,64524,48,Valid
+A014,valid,Aspen Clinic,2001:db8:b::/48,64525,R014,2001:db8:b::/48,64525,48,Valid
+A015,valid,Beacon Clinic,192.0.2.32/28,64526,R015,192.0.2.32/28,64526,28,Valid
+A016,valid,Bluebird Clinic,2001:db8:c::/48,64527,R016,2001:db8:c::/48,64527,48,Valid
+A017,valid,Brookside Clinic,2001:db8:d::/48,64528,R017,2001:db8:d::/48,64528,48,Valid
+A018,valid,Copper Clinic,2001:db8:e::/48,64529,R018,2001:db8:e::/48,64529,48,Valid
+A019,valid,Crescent Clinic,2001:db8:f::/48,64530,R019,2001:db8:f::/48,64530,48,Valid
+A020,valid,Driftwood Clinic,192.0.2.48/28,64531,R020,192.0.2.48/28,64531,28,Valid
+A021,valid,Granite Clinic,2001:db8:10::/48,64532,R021,2001:db8:10::/48,64532,48,Valid
+A022,valid,Harbor Clinic,2001:db8:11::/48,64533,R022,2001:db8:11::/48,64533,48,Valid
+A023,valid,Juniper Clinic,2001:db8:12::/48,64534,R023,2001:db8:12::/48,64534,48,Valid
+A024,valid,Willow Clinic,2001:db8:13::/48,64535,R024,2001:db8:13::/48,64535,48,Valid
+A025,valid,Alder Hardware,192.0.2.64/28,64536,R025,192.0.2.64/28,64536,28,Valid
+A026,valid,Aspen Hardware,2001:db8:14::/48,64537,R026,2001:db8:14::/48,64537,48,Valid
+A027,valid,Beacon Hardware,2001:db8:15::/48,64538,R027,2001:db8:15::/48,64538,48,Valid
+A028,valid,Bluebird Hardware,2001:db8:16::/48,64539,R028,2001:db8:16::/48,64539,48,Valid
+A029,valid,Brookside Hardware,2001:db8:17::/48,64540,R029,2001:db8:17::/48,64540,48,Valid
+A030,valid,Copper Hardware,192.0.2.80/28,64541,R030,192.0.2.80/28,64541,28,Valid
+A031,valid,Crescent Hardware,2001:db8:18::/48,64542,R031,2001:db8:18::/48,64542,48,Valid
+A032,valid,Driftwood Hardware,2001:db8:19::/48,64543,R032,2001:db8:19::/48,64543,48,Valid
+A033,valid,Granite Hardware,2001:db8:1a::/48,64544,R033,2001:db8:1a::/48,64544,48,Valid
+A034,valid,Harbor Hardware,2001:db8:1b::/48,64545,R034,2001:db8:1b::/48,64545,48,Valid
+A035,valid,Juniper Hardware,192.0.2.96/28,64546,R035,192.0.2.96/28,64546,28,Valid
+A036,valid,Willow Hardware,2001:db8:1c::/48,64547,R036,2001:db8:1c::/48,64547,48,Valid
+A037,valid,Alder Law Office,2001:db8:1d::/48,64548,R037,2001:db8:1d::/48,64548,48,Valid
+A038,valid,Aspen Law Office,2001:db8:1e::/48,64549,R038,2001:db8:1e::/48,64549,48,Valid
+A039,valid,Beacon Law Office,2001:db8:1f::/48,64550,R039,2001:db8:1f::/48,64550,48,Valid
+A040,valid,Bluebird Law Office,192.0.2.112/28,64551,R040,192.0.2.112/28,64551,28,Valid
+A041,valid,Brookside Law Office,2001:db8:20::/48,64552,R041,2001:db8:20::/48,64552,48,Valid
+A042,valid,Copper Law Office,2001:db8:21::/48,64553,R042,2001:db8:21::/48,64553,48,Valid
+A043,valid,Crescent Law Office,2001:db8:22::/48,64554,R043,2001:db8:22::/48,64554,48,Valid
+A044,valid,Driftwood Law Office,2001:db8:23::/48,64555,R044,2001:db8:23::/48,64555,48,Valid
+A045,valid,Granite Law Office,192.0.2.128/28,64556,R045,192.0.2.128/28,64556,28,Valid
+A046,valid,Harbor Law Office,2001:db8:24::/48,64557,R046,2001:db8:24::/48,64557,48,Valid
+A047,valid,Juniper Law Office,2001:db8:25::/48,64558,R047,2001:db8:25::/48,64558,48,Valid
+A048,valid,Willow Law Office,2001:db8:26::/48,64559,R048,2001:db8:26::/48,64559,48,Valid
+A049,valid,Alder Dental,2001:db8:27::/48,64560,R049,2001:db8:27::/48,64560,48,Valid
+A050,valid,Aspen Dental,192.0.2.144/28,64561,R050,192.0.2.144/28,64561,28,Valid
+A051,valid,Beacon Dental,2001:db8:28::/48,64562,R051,2001:db8:28::/48,64562,48,Valid
+A052,valid,Bluebird Dental,2001:db8:29::/48,64563,R052,2001:db8:29::/48,64563,48,Valid
+A053,valid,Brookside Dental,2001:db8:2a::/48,64564,R053,2001:db8:2a::/48,64564,48,Valid
+A054,valid,Copper Dental,2001:db8:2b::/48,64565,R054,2001:db8:2b::/48,64565,48,Valid
+A055,valid,Crescent Dental,192.0.2.160/28,64566,R055,192.0.2.160/28,64566,28,Valid
+A056,valid,Driftwood Dental,2001:db8:2c::/48,64567,R056,2001:db8:2c::/48,64567,48,Valid
+A057,valid,Granite Dental,2001:db8:2d::/48,64568,R057,2001:db8:2d::/48,64568,48,Valid
+A058,valid,Harbor Dental,2001:db8:2e::/48,64569,R058,2001:db8:2e::/48,64569,48,Valid
+A059,valid,Juniper Dental,2001:db8:2f::/48,64570,R059,2001:db8:2f::/48,64570,48,Valid
+A060,valid,Willow Dental,192.0.2.176/28,64571,R060,192.0.2.176/28,64571,28,Valid
+A061,valid,Alder Bakery,2001:db8:30::/48,64512,R061,2001:db8:30::/48,64512,48,Valid
+A062,valid,Aspen Bakery,2001:db8:31::/48,64513,R062,2001:db8:31::/48,64513,48,Valid
+A063,valid,Beacon Bakery,2001:db8:32::/48,64514,R063,2001:db8:32::/48,64514,48,Valid
+A064,valid,Bluebird Bakery,2001:db8:33::/48,64515,R064,2001:db8:33::/48,64515,48,Valid
+A065,valid,Brookside Bakery,192.0.2.192/28,64516,R065,192.0.2.192/28,64516,28,Valid
+A066,valid,Copper Bakery,2001:db8:34::/48,64517,R066,2001:db8:34::/48,64517,48,Valid
+A067,valid,Crescent Bakery,2001:db8:35::/48,64518,R067,2001:db8:35::/48,64518,48,Valid
+A068,valid,Driftwood Bakery,2001:db8:36::/48,64519,R068,2001:db8:36::/48,64519,48,Valid
+A069,valid,Granite Bakery,2001:db8:37::/48,64520,R069,2001:db8:37::/48,64520,48,Valid
+A070,valid,Harbor Bakery,192.0.2.208/28,64521,R070,192.0.2.208/28,64521,28,Valid
+A071,valid,Juniper Bakery,2001:db8:38::/48,64522,R071,2001:db8:38::/48,64522,48,Valid
+A072,valid,Willow Bakery,2001:db8:39::/48,64523,R072,2001:db8:39::/48,64523,48,Valid
+A073,valid,Alder Clinic,2001:db8:3a::/48,64524,R073,2001:db8:3a::/48,64524,48,Valid
+A074,valid,Aspen Clinic,2001:db8:3b::/48,64525,R074,2001:db8:3b::/48,64525,48,Valid
+A075,valid,Beacon Clinic,192.0.2.224/28,64526,R075,192.0.2.224/28,64526,28,Valid
+A076,valid,Bluebird Clinic,2001:db8:3c::/48,64527,R076,2001:db8:3c::/48,64527,48,Valid
+A077,valid,Brookside Clinic,2001:db8:3d::/48,64528,R077,2001:db8:3d::/48,64528,48,Valid
+A078,valid,Copper Clinic,2001:db8:3e::/48,64529,R078,2001:db8:3e::/48,64529,48,Valid
+A079,valid,Crescent Clinic,2001:db8:3f::/48,64530,R079,2001:db8:3f::/48,64530,48,Valid
+A080,valid,Driftwood Clinic,192.0.2.240/28,64531,R080,192.0.2.240/28,64531,28,Valid
+A081,valid,Granite Clinic,2001:db8:40::/48,64532,R081,2001:db8:40::/48,64532,48,Valid
+A082,valid,Harbor Clinic,2001:db8:41::/48,64533,R082,2001:db8:41::/48,64533,48,Valid
+A083,valid,Juniper Clinic,2001:db8:42::/48,64534,R083,2001:db8:42::/48,64534,48,Valid
+A084,valid,Willow Clinic,2001:db8:43::/48,64535,R084,2001:db8:43::/48,64535,48,Valid
+A085,valid,Alder Hardware,198.51.100.0/28,64536,R085,198.51.100.0/28,64536,28,Valid
+A086,valid,Aspen Hardware,2001:db8:44::/48,64537,R086,2001:db8:44::/48,64537,48,Valid
+A087,valid,Beacon Hardware,2001:db8:45::/48,64538,R087,2001:db8:45::/48,64538,48,Valid
+A088,valid,Bluebird Hardware,2001:db8:46::/48,64539,R088,2001:db8:46::/48,64539,48,Valid
+A089,valid,Brookside Hardware,2001:db8:47::/48,64540,R089,2001:db8:47::/48,64540,48,Valid
+A090,valid,Copper Hardware,198.51.100.16/28,64541,R090,198.51.100.16/28,64541,28,Valid
+A091,valid,Crescent Hardware,2001:db8:48::/48,64542,R091,2001:db8:48::/48,64542,48,Valid
+A092,valid,Driftwood Hardware,2001:db8:49::/48,64543,R092,2001:db8:49::/48,64543,48,Valid
+A093,valid,Granite Hardware,2001:db8:4a::/48,64544,R093,2001:db8:4a::/48,64544,48,Valid
+A094,valid,Harbor Hardware,2001:db8:4b::/48,64545,R094,2001:db8:4b::/48,64545,48,Valid
+A095,valid,Juniper Hardware,198.51.100.32/28,64546,R095,198.51.100.32/28,64546,28,Valid
+A096,valid,Willow Hardware,2001:db8:4c::/48,64547,R096,2001:db8:4c::/48,64547,48,Valid
+A097,valid,Alder Law Office,2001:db8:4d::/48,64548,R097,2001:db8:4d::/48,64548,48,Valid
+A098,valid,Aspen Law Office,2001:db8:4e::/48,64549,R098,2001:db8:4e::/48,64549,48,Valid
+A099,valid,Beacon Law Office,2001:db8:4f::/48,64550,R099,2001:db8:4f::/48,64550,48,Valid
+A100,valid,Bluebird Law Office,198.51.100.48/28,64551,R100,198.51.100.48/28,64551,28,Valid
+A101,valid,Brookside Law Office,2001:db8:50::/48,64552,R101,2001:db8:50::/48,64552,48,Valid
+A102,valid,Copper Law Office,2001:db8:51::/48,64553,R102,2001:db8:51::/48,64553,48,Valid
+A103,valid,Crescent Law Office,2001:db8:52::/48,64554,R103,2001:db8:52::/48,64554,48,Valid
+A104,valid,Driftwood Law Office,2001:db8:53::/48,64555,R104,2001:db8:53::/48,64555,48,Valid
+A105,valid,Granite Law Office,198.51.100.64/28,64556,R105,198.51.100.64/28,64556,28,Valid
+A106,valid,Harbor Law Office,2001:db8:54::/48,64557,R106,2001:db8:54::/48,64557,48,Valid
+A107,valid,Juniper Law Office,2001:db8:55::/48,64558,R107,2001:db8:55::/48,64558,48,Valid
+A108,valid,Willow Law Office,2001:db8:56::/48,64559,R108,2001:db8:56::/48,64559,48,Valid
+A109,valid,Alder Dental,2001:db8:57::/48,64560,R109,2001:db8:57::/48,64560,48,Valid
+A110,valid,Aspen Dental,198.51.100.80/28,64561,R110,198.51.100.80/28,64561,28,Valid
+A111,valid,Beacon Dental,2001:db8:58::/48,64562,R111,2001:db8:58::/48,64562,48,Valid
+A112,valid,Bluebird Dental,2001:db8:59::/48,64563,R112,2001:db8:59::/48,64563,48,Valid
+A113,valid,Brookside Dental,2001:db8:5a::/48,64564,R113,2001:db8:5a::/48,64564,48,Valid
+A114,valid,Copper Dental,2001:db8:5b::/48,64565,R114,2001:db8:5b::/48,64565,48,Valid
+A115,valid,Crescent Dental,198.51.100.96/28,64566,R115,198.51.100.96/28,64566,28,Valid
+A116,valid,Driftwood Dental,2001:db8:5c::/48,64567,R116,2001:db8:5c::/48,64567,48,Valid
+A117,valid,Granite Dental,2001:db8:5d::/48,64568,R117,2001:db8:5d::/48,64568,48,Valid
+A118,valid,Harbor Dental,2001:db8:5e::/48,64569,R118,2001:db8:5e::/48,64569,48,Valid
+A119,valid,Juniper Dental,2001:db8:5f::/48,64570,R119,2001:db8:5f::/48,64570,48,Valid
+A120,valid,Willow Dental,198.51.100.112/28,64571,R120,198.51.100.112/28,64571,28,Valid
+A121,valid,Alder Bakery,2001:db8:60::/48,64512,R121,2001:db8:60::/48,64512,48,Valid
+A122,valid,Aspen Bakery,2001:db8:61::/48,64513,R122,2001:db8:61::/48,64513,48,Valid
+A123,valid,Beacon Bakery,2001:db8:62::/48,64514,R123,2001:db8:62::/48,64514,48,Valid
+A124,valid,Bluebird Bakery,2001:db8:63::/48,64515,R124,2001:db8:63::/48,64515,48,Valid
+A125,valid,Brookside Bakery,198.51.100.128/28,64516,R125,198.51.100.128/28,64516,28,Valid
+A126,valid,Copper Bakery,2001:db8:64::/48,64517,R126,2001:db8:64::/48,64517,48,Valid
+A127,valid,Crescent Bakery,2001:db8:65::/48,64518,R127,2001:db8:65::/48,64518,48,Valid
+A128,valid,Driftwood Bakery,2001:db8:66::/48,64519,R128,2001:db8:66::/48,64519,48,Valid
+A129,valid,Granite Bakery,2001:db8:67::/48,64520,R129,2001:db8:67::/48,64520,48,Valid
+A130,valid,Harbor Bakery,198.51.100.144/28,64521,R130,198.51.100.144/28,64521,28,Valid
+A131,valid,Juniper Bakery,2001:db8:68::/48,64522,R131,2001:db8:68::/48,64522,48,Valid
+A132,valid,Willow Bakery,2001:db8:69::/48,64523,R132,2001:db8:69::/48,64523,48,Valid
+A133,valid,Alder Clinic,2001:db8:6a::/48,64524,R133,2001:db8:6a::/48,64524,48,Valid
+A134,valid,Aspen Clinic,2001:db8:6b::/48,64525,R134,2001:db8:6b::/48,64525,48,Valid
+A135,valid,Beacon Clinic,198.51.100.160/28,64526,R135,198.51.100.160/28,64526,28,Valid
+A136,valid,Bluebird Clinic,2001:db8:6c::/48,64527,R136,2001:db8:6c::/48,64527,48,Valid
+A137,valid,Brookside Clinic,2001:db8:6d::/48,64528,R137,2001:db8:6d::/48,64528,48,Valid
+A138,valid,Copper Clinic,2001:db8:6e::/48,64529,R138,2001:db8:6e::/48,64529,48,Valid
+A139,valid,Crescent Clinic,2001:db8:6f::/48,64530,R139,2001:db8:6f::/48,64530,48,Valid
+A140,valid,Driftwood Clinic,198.51.100.176/28,64531,R140,198.51.100.176/28,64531,28,Valid
+A141,valid,Granite Clinic,2001:db8:70::/48,64532,R141,2001:db8:70::/48,64532,48,Valid
+A142,valid,Harbor Clinic,2001:db8:71::/48,64533,R142,2001:db8:71::/48,64533,48,Valid
+A143,valid,Juniper Clinic,2001:db8:72::/48,64534,R143,2001:db8:72::/48,64534,48,Valid
+A144,valid,Willow Clinic,2001:db8:73::/48,64535,R144,2001:db8:73::/48,64535,48,Valid
+A145,valid,Alder Hardware,198.51.100.192/28,64536,R145,198.51.100.192/28,64536,28,Valid
+A146,valid,Aspen Hardware,2001:db8:74::/48,64537,R146,2001:db8:74::/48,64537,48,Valid
+A147,valid,Beacon Hardware,2001:db8:75::/48,64538,R147,2001:db8:75::/48,64538,48,Valid
+A148,valid,Bluebird Hardware,2001:db8:76::/48,64539,R148,2001:db8:76::/48,64539,48,Valid
+A149,valid,Brookside Hardware,2001:db8:77::/48,64540,R149,2001:db8:77::/48,64540,48,Valid
+A150,valid,Copper Hardware,198.51.100.208/28,64541,R150,198.51.100.208/28,64541,28,Valid
+A151,valid,Crescent Hardware,2001:db8:78::/48,64542,R151,2001:db8:78::/48,64542,48,Valid
+A152,valid,Driftwood Hardware,2001:db8:79::/48,64543,R152,2001:db8:79::/48,64543,48,Valid
+A153,valid,Granite Hardware,2001:db8:7a::/48,64544,R153,2001:db8:7a::/48,64544,48,Valid
+A154,valid,Harbor Hardware,2001:db8:7b::/48,64545,R154,2001:db8:7b::/48,64545,48,Valid
+A155,valid,Juniper Hardware,198.51.100.224/28,64546,R155,198.51.100.224/28,64546,28,Valid
+A156,valid,Willow Hardware,2001:db8:7c::/48,64547,R156,2001:db8:7c::/48,64547,48,Valid
+A157,valid,Alder Law Office,2001:db8:7d::/48,64548,R157,2001:db8:7d::/48,64548,48,Valid
+A158,valid,Aspen Law Office,2001:db8:7e::/48,64549,R158,2001:db8:7e::/48,64549,48,Valid
+A159,valid,Beacon Law Office,2001:db8:7f::/48,64550,R159,2001:db8:7f::/48,64550,48,Valid
+A160,valid,Bluebird Law Office,198.51.100.240/28,64551,R160,198.51.100.240/28,64551,28,Valid
+A161,valid,Brookside Law Office,2001:db8:80::/48,64552,R161,2001:db8:80::/48,64552,48,Valid
+A162,valid,Copper Law Office,2001:db8:81::/48,64553,R162,2001:db8:81::/48,64553,48,Valid
+A163,valid,Crescent Law Office,2001:db8:82::/48,64554,R163,2001:db8:82::/48,64554,48,Valid
+A164,valid,Driftwood Law Office,2001:db8:83::/48,64555,R164,2001:db8:83::/48,64555,48,Valid
+A165,valid,Granite Law Office,203.0.113.0/28,64556,R165,203.0.113.0/28,64556,28,Valid
+A166,valid,Harbor Law Office,2001:db8:84::/48,64557,R166,2001:db8:84::/48,64557,48,Valid
+A167,valid,Juniper Law Office,2001:db8:85::/48,64558,R167,2001:db8:85::/48,64558,48,Valid
+A168,valid,Willow Law Office,2001:db8:86::/48,64559,R168,2001:db8:86::/48,64559,48,Valid
+A169,valid,Alder Dental,2001:db8:87::/48,64560,R169,2001:db8:87::/48,64560,48,Valid
+A170,valid,Aspen Dental,203.0.113.16/28,64561,R170,203.0.113.16/28,64561,28,Valid
+A171,valid,Beacon Dental,2001:db8:88::/48,64562,R171,2001:db8:88::/48,64562,48,Valid
+A172,valid,Bluebird Dental,2001:db8:89::/48,64563,R172,2001:db8:89::/48,64563,48,Valid
+A173,valid,Brookside Dental,2001:db8:8a::/48,64564,R173,2001:db8:8a::/48,64564,48,Valid
+A174,valid,Copper Dental,2001:db8:8b::/48,64565,R174,2001:db8:8b::/48,64565,48,Valid
+A175,valid,Crescent Dental,203.0.113.32/28,64566,R175,203.0.113.32/28,64566,28,Valid
+A176,valid,Driftwood Dental,2001:db8:8c::/48,64567,R176,2001:db8:8c::/48,64567,48,Valid
+A177,valid,Granite Dental,2001:db8:8d::/48,64568,R177,2001:db8:8d::/48,64568,48,Valid
+A178,valid,Harbor Dental,2001:db8:8e::/48,64569,R178,2001:db8:8e::/48,64569,48,Valid
+A179,valid,Juniper Dental,2001:db8:8f::/48,64570,R179,2001:db8:8f::/48,64570,48,Valid
+A180,valid,Willow Dental,203.0.113.48/28,64571,R180,203.0.113.48/28,64571,28,Valid
+A181,valid,Alder Bakery,2001:db8:90::/48,64512,R181,2001:db8:90::/48,64512,48,Valid
+A182,valid,Aspen Bakery,2001:db8:91::/48,64513,R182,2001:db8:91::/48,64513,48,Valid
+A183,valid,Beacon Bakery,2001:db8:92::/48,64514,R183,2001:db8:92::/48,64514,48,Valid
+A184,valid,Bluebird Bakery,2001:db8:93::/48,64515,R184,2001:db8:93::/48,64515,48,Valid
+A185,valid,Brookside Bakery,203.0.113.64/28,64516,R185,203.0.113.64/28,64516,28,Valid
+A186,valid,Copper Bakery,2001:db8:94::/48,64517,R186,2001:db8:94::/48,64517,48,Valid
+A187,valid,Crescent Bakery,2001:db8:95::/48,64518,R187,2001:db8:95::/48,64518,48,Valid
+A188,valid,Driftwood Bakery,2001:db8:96::/48,64519,R188,2001:db8:96::/48,64519,48,Valid
+A189,valid,Granite Bakery,2001:db8:97::/48,64520,R189,2001:db8:97::/48,64520,48,Valid
+A190,valid,Harbor Bakery,203.0.113.80/28,64521,R190,203.0.113.80/28,64521,28,Valid
+A191,valid,Juniper Bakery,2001:db8:98::/48,64522,R191,2001:db8:98::/48,64522,48,Valid
+A192,valid,Willow Bakery,2001:db8:99::/48,64523,R192,2001:db8:99::/48,64523,48,Valid
+A193,valid,Alder Clinic,2001:db8:9a::/48,64524,R193,2001:db8:9a::/48,64524,48,Valid
+A194,valid,Aspen Clinic,2001:db8:9b::/48,64525,R194,2001:db8:9b::/48,64525,48,Valid
+A195,valid,Beacon Clinic,203.0.113.96/28,64526,R195,203.0.113.96/28,64526,28,Valid
+A196,valid,Bluebird Clinic,2001:db8:9c::/48,64527,R196,2001:db8:9c::/48,64527,48,Valid
+A197,valid,Brookside Clinic,2001:db8:9d::/48,64528,R197,2001:db8:9d::/48,64528,48,Valid
+A198,valid,Copper Clinic,2001:db8:9e::/48,64529,R198,2001:db8:9e::/48,64529,48,Valid
+A199,valid,Crescent Clinic,2001:db8:9f::/48,64530,R199,2001:db8:9f::/48,64530,48,Valid
+A200,valid,Driftwood Clinic,203.0.113.112/28,64531,R200,203.0.113.112/28,64531,28,Valid

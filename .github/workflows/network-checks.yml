@@ -1,0 +1,94 @@
+# Northlake Fiber network checks
+#
+# GitHub runs this automatically on every pull request. It checks the
+# configuration files in data/ EXACTLY as they are in the pull request.
+# It never runs the data generator, so nothing is regenerated or overwritten.
+#
+# There are four checks. Each one runs in its own job, side by side, so every
+# check runs even if another one fails. The pull request shows each check
+# with a green tick (passed) or a red cross (failed).
+#
+#   RPKI validator    scripts/validator.py        on data/announcements.csv and data/roas.csv
+#   Security checks   scripts/security_checks.py  on the customer_*.csv files in data/
+#   Tests             pytest                      on the scripts (uses tests/fixtures/, not data/)
+#   Linter            flake8                      on all Python files
+#
+# Fake data only: nothing here connects to a real router or network.
+
+name: Northlake network checks
+
+on:
+  pull_request:        # every pull request (opened, updated, or reopened)
+  workflow_dispatch:   # also lets you start it by hand from the Actions tab
+
+# The workflow only needs to read the code.
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    strategy:
+      # Keep running the other checks when one fails.
+      fail-fast: false
+      matrix:
+        include:
+          - check: RPKI validator
+            command: python scripts/validator.py
+            explains: Every BGP announcement must match a ROA (right origin AS, not longer than max length).
+          - check: Security checks
+            command: python scripts/security_checks.py
+            explains: Every customer needs a correct route filter, only its own announcements, and strict anti-spoofing.
+          - check: Tests (pytest)
+            command: python -m pytest -v
+            explains: The scripts must still catch every problem in the demonstration fixture.
+          - check: Linter (flake8)
+            command: python -m flake8 --count --show-source --statistics
+            explains: The Python code must have no coding errors or formatting problems.
+
+    steps:
+      - name: Get the code from the pull request
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages from requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Run ${{ matrix.check }}
+        env:
+          CHECK_NAME: ${{ matrix.check }}
+          CHECK_EXPLAINS: ${{ matrix.explains }}
+        run: |
+          # Run the check, show its output in the log, and keep a copy.
+          set +e
+          ${{ matrix.command }} 2>&1 | tee check-output.txt
+          exit_code=${PIPESTATUS[0]}
+          set -e
+
+          # Write a short report to the job's Summary page.
+          {
+            if [ "$exit_code" -eq 0 ]; then
+              echo "## ✅ $CHECK_NAME: passed"
+            else
+              echo "## ❌ $CHECK_NAME: failed (exit code $exit_code)"
+            fi
+            echo
+            echo "**What this checks:** $CHECK_EXPLAINS"
+            echo
+            echo '```text'
+            cat check-output.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          # A non-zero exit code marks this check as failed.
+          exit "$exit_code"

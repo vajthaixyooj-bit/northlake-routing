@@ -1,0 +1,29 @@
+{
+  "description": "Fake anti-spoofing settings on router ports that connect to customers. urpf is 'strict', 'loose', or 'off'. ingress_acl says whether an address filter is turned on.",
+  "interfaces": [
+    {
+      "router": "nlf-edge-01",
+      "interface": "port-1",
+      "customer_asn": 64501,
+      "urpf": "strict",
+      "ingress_acl": true,
+      "note": "Fully protected. Should pass."
+    },
+    {
+      "router": "nlf-edge-01",
+      "interface": "port-2",
+      "customer_asn": 64502,
+      "urpf": "loose",
+      "ingress_acl": true,
+      "note": "Loose mode is weaker than strict mode on a customer port. Should get a warning."
+    },
+    {
+      "router": "nlf-edge-02",
+      "interface": "port-1",
+      "customer_asn": 64503,
+      "urpf": "off",
+      "ingress_acl": false,
+      "note": "No protection at all. Should fail."
+    }
+  ]
+}

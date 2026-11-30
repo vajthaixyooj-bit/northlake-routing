@@ -1,0 +1,13 @@
+customer_id,customer_name,check_area,planted_problem
+C05,Brookside Bakery,route filter,No route filter is configured at all.
+C10,Harbor Bakery,route filter,Route filter is missing one of the customer's own blocks.
+C15,Beacon Clinic,route filter + announcements,"Route filter allows customer 16's block, and customer 15 announces it (route leak)."
+C20,Driftwood Clinic,route filter,Route filter max length is too loose (allows pieces down to /32).
+C25,Alder Hardware,announcements,Announces customer 26's block (the route filter blocks it).
+C30,Copper Hardware,announcements,Announces a smaller piece of its own block than allowed (the filter blocks it).
+C35,Juniper Hardware,announcements,Announces a block that is not assigned to anyone (the filter blocks it).
+C40,Bluebird Law Office,anti-spoofing,uRPF is off and the source address filter is disabled.
+C45,Granite Law Office,anti-spoofing,uRPF is in loose mode instead of strict mode.
+C50,Aspen Dental,anti-spoofing,Source address filter also allows customer 51's block.
+C55,Crescent Dental,anti-spoofing,Source address filter is missing one of the customer's own blocks.
+C60,Willow Dental,anti-spoofing,No customer-facing interface is recorded for this customer.

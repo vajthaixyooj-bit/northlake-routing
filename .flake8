@@ -1,0 +1,6 @@
+# Settings for flake8 (the linter).
+[flake8]
+# Allow lines up to 120 characters (the default of 79 is very short).
+max-line-length = 120
+# Don't check the virtual environment or Python's cache folders.
+exclude = .venv, __pycache__, .pytest_cache

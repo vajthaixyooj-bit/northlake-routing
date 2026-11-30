@@ -1,0 +1,30 @@
+{
+  "description": "Fake announcements that customers send to Northlake Fiber. The note explains what the customer filter check should decide.",
+  "announcements": [
+    {
+      "customer_asn": 64501,
+      "prefix": "198.51.100.0/25",
+      "note": "On Maple Bakery's list and not too small. Should be accepted."
+    },
+    {
+      "customer_asn": 64501,
+      "prefix": "198.51.100.128/25",
+      "note": "The other half of Maple Bakery's block. Should be accepted."
+    },
+    {
+      "customer_asn": 64502,
+      "prefix": "203.0.113.0/25",
+      "note": "Exactly Cedar Clinic's block. Should be accepted."
+    },
+    {
+      "customer_asn": 64502,
+      "prefix": "192.0.2.0/24",
+      "note": "This belongs to Northlake Fiber, not Cedar Clinic. Should be rejected."
+    },
+    {
+      "customer_asn": 64503,
+      "prefix": "203.0.113.128/26",
+      "note": "Inside Birch School's block, but smaller than /25. Should be rejected."
+    }
+  ]
+}

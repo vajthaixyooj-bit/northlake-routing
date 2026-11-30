@@ -1,0 +1,36 @@
+# Files and folders Git should NOT save.
+# They are made on each computer, or they could hold private information.
+
+# Virtual environments (each computer makes its own with: python -m venv .venv)
+.venv/
+venv/
+env/
+
+# Python cache files (Python makes these automatically)
+__pycache__/
+*.py[cod]
+
+# Test and linter caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output file made by the GitHub workflow
+check-output.txt
+
+# Secrets and personal settings: never upload these
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Editor settings (personal to each person)
+.vscode/
+.idea/
+
+# Files Windows, macOS and OneDrive create by themselves
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

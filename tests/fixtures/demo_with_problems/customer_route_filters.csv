@@ -1,0 +1,197 @@
+customer_id,customer_name,allowed_prefix,max_length
+C01,Alder Bakery,2001:db8::/48,48
+C01,Alder Bakery,2001:db8:30::/48,48
+C01,Alder Bakery,2001:db8:60::/48,48
+C01,Alder Bakery,2001:db8:90::/48,48
+C02,Aspen Bakery,2001:db8:1::/48,48
+C02,Aspen Bakery,2001:db8:31::/48,48
+C02,Aspen Bakery,2001:db8:61::/48,48
+C02,Aspen Bakery,2001:db8:91::/48,48
+C03,Beacon Bakery,2001:db8:2::/48,48
+C03,Beacon Bakery,2001:db8:32::/48,48
+C03,Beacon Bakery,2001:db8:62::/48,48
+C03,Beacon Bakery,2001:db8:92::/48,48
+C04,Bluebird Bakery,2001:db8:3::/48,48
+C04,Bluebird Bakery,2001:db8:33::/48,48
+C04,Bluebird Bakery,2001:db8:63::/48,48
+C04,Bluebird Bakery,2001:db8:93::/48,48
+C06,Copper Bakery,2001:db8:4::/48,48
+C06,Copper Bakery,2001:db8:34::/48,48
+C06,Copper Bakery,2001:db8:64::/48,48
+C06,Copper Bakery,2001:db8:94::/48,48
+C07,Crescent Bakery,2001:db8:5::/48,48
+C07,Crescent Bakery,2001:db8:35::/48,48
+C07,Crescent Bakery,2001:db8:65::/48,48
+C07,Crescent Bakery,2001:db8:95::/48,48
+C08,Driftwood Bakery,2001:db8:6::/48,48
+C08,Driftwood Bakery,2001:db8:36::/48,48
+C08,Driftwood Bakery,2001:db8:66::/48,48
+C08,Driftwood Bakery,2001:db8:96::/48,48
+C09,Granite Bakery,2001:db8:7::/48,48
+C09,Granite Bakery,2001:db8:37::/48,48
+C09,Granite Bakery,2001:db8:67::/48,48
+C09,Granite Bakery,2001:db8:97::/48,48
+C10,Harbor Bakery,192.0.2.16/28,28
+C10,Harbor Bakery,192.0.2.208/28,28
+C10,Harbor Bakery,198.51.100.144/28,28
+C11,Juniper Bakery,2001:db8:8::/48,48
+C11,Juniper Bakery,2001:db8:38::/48,48
+C11,Juniper Bakery,2001:db8:68::/48,48
+C11,Juniper Bakery,2001:db8:98::/48,48
+C12,Willow Bakery,2001:db8:9::/48,48
+C12,Willow Bakery,2001:db8:39::/48,48
+C12,Willow Bakery,2001:db8:69::/48,48
+C12,Willow Bakery,2001:db8:99::/48,48
+C13,Alder Clinic,2001:db8:a::/48,48
+C13,Alder Clinic,2001:db8:3a::/48,48
+C13,Alder Clinic,2001:db8:6a::/48,48
+C13,Alder Clinic,2001:db8:9a::/48,48
+C14,Aspen Clinic,2001:db8:b::/48,48
+C14,Aspen Clinic,2001:db8:3b::/48,48
+C14,Aspen Clinic,2001:db8:6b::/48,48
+C14,Aspen Clinic,2001:db8:9b::/48,48
+C15,Beacon Clinic,192.0.2.32/28,28
+C15,Beacon Clinic,192.0.2.224/28,28
+C15,Beacon Clinic,198.51.100.160/28,28
+C15,Beacon Clinic,203.0.113.96/28,28
+C15,Beacon Clinic,2001:db8:c::/48,48
+C16,Bluebird Clinic,2001:db8:c::/48,48
+C16,Bluebird Clinic,2001:db8:3c::/48,48
+C16,Bluebird Clinic,2001:db8:6c::/48,48
+C16,Bluebird Clinic,2001:db8:9c::/48,48
+C17,Brookside Clinic,2001:db8:d::/48,48
+C17,Brookside Clinic,2001:db8:3d::/48,48
+C17,Brookside Clinic,2001:db8:6d::/48,48
+C17,Brookside Clinic,2001:db8:9d::/48,48
+C18,Copper Clinic,2001:db8:e::/48,48
+C18,Copper Clinic,2001:db8:3e::/48,48
+C18,Copper Clinic,2001:db8:6e::/48,48
+C18,Copper Clinic,2001:db8:9e::/48,48
+C19,Crescent Clinic,2001:db8:f::/48,48
+C19,Crescent Clinic,2001:db8:3f::/48,48
+C19,Crescent Clinic,2001:db8:6f::/48,48
+C19,Crescent Clinic,2001:db8:9f::/48,48
+C20,Driftwood Clinic,192.0.2.48/28,32
+C20,Driftwood Clinic,192.0.2.240/28,28
+C20,Driftwood Clinic,198.51.100.176/28,28
+C20,Driftwood Clinic,203.0.113.112/28,28
+C21,Granite Clinic,2001:db8:10::/48,48
+C21,Granite Clinic,2001:db8:40::/48,48
+C21,Granite Clinic,2001:db8:70::/48,48
+C22,Harbor Clinic,2001:db8:11::/48,48
+C22,Harbor Clinic,2001:db8:41::/48,48
+C22,Harbor Clinic,2001:db8:71::/48,48
+C23,Juniper Clinic,2001:db8:12::/48,48
+C23,Juniper Clinic,2001:db8:42::/48,48
+C23,Juniper Clinic,2001:db8:72::/48,48
+C24,Willow Clinic,2001:db8:13::/48,48
+C24,Willow Clinic,2001:db8:43::/48,48
+C24,Willow Clinic,2001:db8:73::/48,48
+C25,Alder Hardware,192.0.2.64/28,28
+C25,Alder Hardware,198.51.100.0/28,28
+C25,Alder Hardware,198.51.100.192/28,28
+C26,Aspen Hardware,2001:db8:14::/48,48
+C26,Aspen Hardware,2001:db8:44::/48,48
+C26,Aspen Hardware,2001:db8:74::/48,48
+C27,Beacon Hardware,2001:db8:15::/48,48
+C27,Beacon Hardware,2001:db8:45::/48,48
+C27,Beacon Hardware,2001:db8:75::/48,48
+C28,Bluebird Hardware,2001:db8:16::/48,48
+C28,Bluebird Hardware,2001:db8:46::/48,48
+C28,Bluebird Hardware,2001:db8:76::/48,48
+C29,Brookside Hardware,2001:db8:17::/48,48
+C29,Brookside Hardware,2001:db8:47::/48,48
+C29,Brookside Hardware,2001:db8:77::/48,48
+C30,Copper Hardware,192.0.2.80/28,28
+C30,Copper Hardware,198.51.100.16/28,28
+C30,Copper Hardware,198.51.100.208/28,28
+C31,Crescent Hardware,2001:db8:18::/48,48
+C31,Crescent Hardware,2001:db8:48::/48,48
+C31,Crescent Hardware,2001:db8:78::/48,48
+C32,Driftwood Hardware,2001:db8:19::/48,48
+C32,Driftwood Hardware,2001:db8:49::/48,48
+C32,Driftwood Hardware,2001:db8:79::/48,48
+C33,Granite Hardware,2001:db8:1a::/48,48
+C33,Granite Hardware,2001:db8:4a::/48,48
+C33,Granite Hardware,2001:db8:7a::/48,48
+C34,Harbor Hardware,2001:db8:1b::/48,48
+C34,Harbor Hardware,2001:db8:4b::/48,48
+C34,Harbor Hardware,2001:db8:7b::/48,48
+C35,Juniper Hardware,192.0.2.96/28,28
+C35,Juniper Hardware,198.51.100.32/28,28
+C35,Juniper Hardware,198.51.100.224/28,28
+C36,Willow Hardware,2001:db8:1c::/48,48
+C36,Willow Hardware,2001:db8:4c::/48,48
+C36,Willow Hardware,2001:db8:7c::/48,48
+C37,Alder Law Office,2001:db8:1d::/48,48
+C37,Alder Law Office,2001:db8:4d::/48,48
+C37,Alder Law Office,2001:db8:7d::/48,48
+C38,Aspen Law Office,2001:db8:1e::/48,48
+C38,Aspen Law Office,2001:db8:4e::/48,48
+C38,Aspen Law Office,2001:db8:7e::/48,48
+C39,Beacon Law Office,2001:db8:1f::/48,48
+C39,Beacon Law Office,2001:db8:4f::/48,48
+C39,Beacon Law Office,2001:db8:7f::/48,48
+C40,Bluebird Law Office,192.0.2.112/28,28
+C40,Bluebird Law Office,198.51.100.48/28,28
+C40,Bluebird Law Office,198.51.100.240/28,28
+C41,Brookside Law Office,2001:db8:20::/48,48
+C41,Brookside Law Office,2001:db8:50::/48,48
+C41,Brookside Law Office,2001:db8:80::/48,48
+C42,Copper Law Office,2001:db8:21::/48,48
+C42,Copper Law Office,2001:db8:51::/48,48
+C42,Copper Law Office,2001:db8:81::/48,48
+C43,Crescent Law Office,2001:db8:22::/48,48
+C43,Crescent Law Office,2001:db8:52::/48,48
+C43,Crescent Law Office,2001:db8:82::/48,48
+C44,Driftwood Law Office,2001:db8:23::/48,48
+C44,Driftwood Law Office,2001:db8:53::/48,48
+C44,Driftwood Law Office,2001:db8:83::/48,48
+C45,Granite Law Office,192.0.2.128/28,28
+C45,Granite Law Office,198.51.100.64/28,28
+C45,Granite Law Office,203.0.113.0/28,28
+C46,Harbor Law Office,2001:db8:24::/48,48
+C46,Harbor Law Office,2001:db8:54::/48,48
+C46,Harbor Law Office,2001:db8:84::/48,48
+C47,Juniper Law Office,2001:db8:25::/48,48
+C47,Juniper Law Office,2001:db8:55::/48,48
+C47,Juniper Law Office,2001:db8:85::/48,48
+C48,Willow Law Office,2001:db8:26::/48,48
+C48,Willow Law Office,2001:db8:56::/48,48
+C48,Willow Law Office,2001:db8:86::/48,48
+C49,Alder Dental,2001:db8:27::/48,48
+C49,Alder Dental,2001:db8:57::/48,48
+C49,Alder Dental,2001:db8:87::/48,48
+C50,Aspen Dental,192.0.2.144/28,28
+C50,Aspen Dental,198.51.100.80/28,28
+C50,Aspen Dental,203.0.113.16/28,28
+C51,Beacon Dental,2001:db8:28::/48,48
+C51,Beacon Dental,2001:db8:58::/48,48
+C51,Beacon Dental,2001:db8:88::/48,48
+C52,Bluebird Dental,2001:db8:29::/48,48
+C52,Bluebird Dental,2001:db8:59::/48,48
+C52,Bluebird Dental,2001:db8:89::/48,48
+C53,Brookside Dental,2001:db8:2a::/48,48
+C53,Brookside Dental,2001:db8:5a::/48,48
+C53,Brookside Dental,2001:db8:8a::/48,48
+C54,Copper Dental,2001:db8:2b::/48,48
+C54,Copper Dental,2001:db8:5b::/48,48
+C54,Copper Dental,2001:db8:8b::/48,48
+C55,Crescent Dental,192.0.2.160/28,28
+C55,Crescent Dental,198.51.100.96/28,28
+C55,Crescent Dental,203.0.113.32/28,28
+C56,Driftwood Dental,2001:db8:2c::/48,48
+C56,Driftwood Dental,2001:db8:5c::/48,48
+C56,Driftwood Dental,2001:db8:8c::/48,48
+C57,Granite Dental,2001:db8:2d::/48,48
+C57,Granite Dental,2001:db8:5d::/48,48
+C57,Granite Dental,2001:db8:8d::/48,48
+C58,Harbor Dental,2001:db8:2e::/48,48
+C58,Harbor Dental,2001:db8:5e::/48,48
+C58,Harbor Dental,2001:db8:8e::/48,48
+C59,Juniper Dental,2001:db8:2f::/48,48
+C59,Juniper Dental,2001:db8:5f::/48,48
+C59,Juniper Dental,2001:db8:8f::/48,48
+C60,Willow Dental,192.0.2.176/28,28
+C60,Willow Dental,198.51.100.112/28,28
+C60,Willow Dental,203.0.113.48/28,28

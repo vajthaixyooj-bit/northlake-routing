@@ -1,0 +1,13 @@
+# How Git should handle line endings.
+
+# Text files: Git decides automatically.
+* text=auto
+
+# CSV files: save them exactly as they are, with no line-ending changes.
+# A test checks the demonstration fixture byte for byte, so the files must be
+# the same on Windows and on GitHub's Linux computers.
+*.csv -text
+
+# Shell and workflow files must use Linux line endings.
+*.sh text eol=lf
+*.yml text eol=lf

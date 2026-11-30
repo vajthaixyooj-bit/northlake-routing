@@ -1,0 +1,26 @@
+{
+  "description": "Fake customer route filters. Each customer may only announce the prefixes on their list, and no smaller than max_length.",
+  "customers": [
+    {
+      "name": "Maple Bakery",
+      "asn": 64501,
+      "allowed_prefixes": [
+        { "prefix": "198.51.100.0/24", "max_length": 25 }
+      ]
+    },
+    {
+      "name": "Cedar Clinic",
+      "asn": 64502,
+      "allowed_prefixes": [
+        { "prefix": "203.0.113.0/25", "max_length": 25 }
+      ]
+    },
+    {
+      "name": "Birch School",
+      "asn": 64503,
+      "allowed_prefixes": [
+        { "prefix": "203.0.113.128/25", "max_length": 25 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Extra Python packages this project needs.
+# Install them with:  pip install -r requirements.txt
+
+# pytest runs the tests in the tests/ folder.
+pytest>=8.0
+
+# flake8 is a linter: it checks the code for mistakes and messy formatting.
+flake8>=7.0
